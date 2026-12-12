@@ -1,0 +1,5 @@
+/target
+netwatch-report-*.md
+netwatch-rapor-*.md
+*.jsonl
+.DS_Store
